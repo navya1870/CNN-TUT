@@ -21,8 +21,10 @@ The model takes a 28 × 28 grayscale image as input and predicts which digit it 
 - NumPy
 - pandas
 - Matplotlib
-- TensorFlow and Keras
+- Seaborn
+- TensorFlow
+- Keras
 
 ## Author
 
-Navya Jain
+Navya
